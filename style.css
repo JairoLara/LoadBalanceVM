@@ -1,0 +1,64 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    
+}
+
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 15px;
+}
+
+header {
+    margin-bottom: 45px;
+}
+
+.servers {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.server-card {
+    background: white;
+    width: 280px;
+    padding: 30px 20px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s;
+}
+
+.server-card h2 {
+    margin-bottom: 10px;
+}
+
+.ip {
+    color: #64748b;
+    margin-bottom: 20px;
+}
+
+.status {
+    color: #15803d;
+    padding: 8px 16px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+@media (max-width: 650px) {
+    header h1 {
+        font-size: 28px;
+    }
+
+    .servers {
+        align-items: center;
+    }
+}
