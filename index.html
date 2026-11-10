@@ -10,23 +10,36 @@
 <body>
 
     <main class="container">
+
         <header>
             <h1>Load Balance VM</h1>
+            <p>Servidores web</p>
         </header>
 
         <section class="servers">
+
             <article class="server-card">
-                <h2>Page 1</h2>
+                <h2>Server 1</h2>
                 <p class="ip">192.168.110.130</p>
-                <span class="status">Activo</span>
+
+                <div class="status inactive" id="page1-status">
+                    <span class="status-dot"></span>
+                    <span>Inactivo</span>
+                </div>
             </article>
 
             <article class="server-card">
-                <h2>Page 2</h2>
+                <h2>Server 2</h2>
                 <p class="ip">192.168.110.131</p>
-                <span class="status">Activo</span>
+
+                <div class="status inactive" id="page2-status">
+                    <span class="status-dot"></span>
+                    <span>Inactivo</span>
+                </div>
             </article>
+
         </section>
+
     </main>
 
 </body>
