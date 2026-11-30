@@ -5,7 +5,12 @@ import { register } from '@/routes';
 /* @end-chisel-registration */
 
 export default function Welcome() {
-    const { auth } = usePage().props;
+    const { auth, serverName } = usePage<{
+        auth: {
+            user: any;
+        };
+        serverName: String;
+    }>().props;
 
     return (
         <>
@@ -13,6 +18,9 @@ export default function Welcome() {
             <div className="flex min-h-screen flex-col items-center bg-[#FDFDFC] p-6 text-[#1b1b18] lg:justify-center lg:p-8 dark:bg-[#0a0a0a]">
                 <header className="mb-6 w-full max-w-[335px] text-sm not-has-[nav]:hidden lg:max-w-4xl">
                     <nav className="flex items-center justify-end gap-4">
+                        <span className="rounded-full border border-green-500/40 bg-green-500/10 px-3 py-1.5 text-xs font-semibold text-green-700 dark:text-green-400">
+                            Servidor: {serverName ?? 'Desconocido'}
+                        </span>
                         {auth.user ? (
                             <Link
                                 href={dashboard()}
