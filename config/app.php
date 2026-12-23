@@ -14,6 +14,7 @@ return [
     */
 
     'name' => env('APP_NAME', 'Laravel'),
+    'region' => env('APP_REGION', 'Zona no identificada'),
     'server_name' => env('APP_SERVER_NAME', 'UNKNOWN'),
 
     /*
