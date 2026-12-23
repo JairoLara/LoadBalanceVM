@@ -42,7 +42,16 @@
             <title>{{ config('app.name', 'Laravel') }}</title>
         </x-inertia::head>
     </head>
-    <body class="font-sans antialiased">
+    
+   <body class="font-sans antialiased">
+        @php
+            $region = config('app.region', 'Zona no identificada');
+        @endphp
+
+        <div style="background: #1d4ed8; color: white; text-align: center; padding: 8px; font-weight: bold;">
+            Región de conexión: {{ $region }}
+        </div>
+    
         <x-inertia::app />
     </body>
 </html>
